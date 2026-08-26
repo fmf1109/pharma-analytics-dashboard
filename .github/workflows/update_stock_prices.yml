@@ -1,0 +1,28 @@
+name: Update Stock Prices
+
+on:
+  schedule:
+    - cron: "30 23 * * 1-5"
+  workflow_dispatch:
+
+jobs:
+  update-stock-prices:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: |
+          pip install pandas yfinance sqlalchemy psycopg2-binary
+
+      - name: Update stock prices
+        env:
+          DATABASE_URL: ${{ secrets.DATABASE_URL }}
+        run: python stock_price_pipeline_automation.py
