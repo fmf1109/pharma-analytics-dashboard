@@ -1,13 +1,6 @@
 #!/usr/bin/env python
 # coding: utf-8
 
-# In[121]:
-
-
-#this notebook is used to upload the
-#automation code into github
-
-
 # In[ ]:
 
 
@@ -254,6 +247,15 @@ else:
             "start_date": new_stock_data["trade_date"].min(),
             "end_date": new_stock_data["trade_date"].max()
         }
+    )
+
+    #make trade_date types match before duplicate comparison
+    new_stock_data["trade_date"] = pd.to_datetime(
+        new_stock_data["trade_date"]
+    )
+
+    existing_stock_data["trade_date"] = pd.to_datetime(
+        existing_stock_data["trade_date"]
     )
 
     print("existing sql rows found:", len(existing_stock_data))
