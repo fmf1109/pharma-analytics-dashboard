@@ -6,7 +6,7 @@ on:
     timezone: "America/New_York"
   - cron: "15 22 * * *"
     timezone: "America/New_York"
-workflow_dispatch:
+ workflow_dispatch:
 
 jobs:
   update-stock-prices:
