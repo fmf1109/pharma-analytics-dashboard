@@ -1,8 +1,9 @@
 name: Update Stock Prices
 
 on:
-  schedule:
-  - cron: "15 0 * * 2-6"
+ schedule:
+  - cron: "15 20 * * 1-5"
+    timezone: "America/New_York"
   workflow_dispatch:
 
 jobs:
