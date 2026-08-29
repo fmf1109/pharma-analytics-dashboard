@@ -4,8 +4,6 @@ on:
  schedule:
   - cron: "15 20 * * 1-5"
     timezone: "America/New_York"
-  - cron: "45 22 * * *"
-    timezone: "America/New_York"
  workflow_dispatch:
 
 jobs:
