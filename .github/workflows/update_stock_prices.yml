@@ -21,7 +21,7 @@ jobs:
 
       - name: Install dependencies
         run: |
-          pip install pandas yfinance sqlalchemy psycopg2-binary
+         pip install pandas yfinance sqlalchemy "psycopg[binary]"
 
       - name: Update stock prices
         env:
