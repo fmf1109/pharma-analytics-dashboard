@@ -1,10 +1,18 @@
 name: Update Stock Prices
 
 on:
- schedule:
-  - cron: "15 20 * * 1-5"
-    timezone: "America/New_York"
- workflow_dispatch:
+  schedule:
+    - cron: "15 20 * * 1-5"
+      timezone: "America/New_York"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  id-token: write
+
+concurrency:
+  group: pharma-data-sync
+  cancel-in-progress: false
 
 jobs:
   update-stock-prices:
@@ -21,9 +29,23 @@ jobs:
 
       - name: Install dependencies
         run: |
-         pip install pandas yfinance sqlalchemy "psycopg[binary]"
+          pip install pandas yfinance sqlalchemy "psycopg[binary]" google-auth google-api-python-client
 
       - name: Update stock prices
         env:
           DATABASE_URL: ${{ secrets.DATABASE_URL }}
         run: python stock_price_pipeline_automation.py
+
+      - name: Authenticate with Google Cloud
+        uses: google-github-actions/auth@v3
+        with:
+          workload_identity_provider: ${{ vars.GCP_WORKLOAD_IDENTITY_PROVIDER }}
+          service_account: ${{ vars.GCP_SERVICE_ACCOUNT }}
+          token_format: access_token
+          access_token_scopes: https://www.googleapis.com/auth/spreadsheets
+
+      - name: Synchronize Google Sheets
+        env:
+          DATABASE_URL: ${{ secrets.DATABASE_URL }}
+          GOOGLE_SHEETS_ID: ${{ vars.GOOGLE_SHEETS_ID }}
+        run: python sync_google_sheets.py
