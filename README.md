@@ -4,7 +4,7 @@ An end-to-end pharmaceutical industry analytics platform designed to evaluate fi
 
 ## Interactive Dashboards
 
-[Explore the Pharmaceutical Performance Analytics Platform](https://public.tableau.com/views/PharmaceuticalPerformanceAnalyticsPlatform/IndustryComparison)
+[Explore the Pharmaceutical Performance Analytics Platform](https://public.tableau.com/views/PharmaceuticalPerformanceAnalyticsPlatform/PharmaceuticalPerformanceDashboard)
 
 The platform consists of two interactive Tableau dashboards:
 
