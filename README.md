@@ -12,9 +12,13 @@ The platform consists of two interactive Tableau dashboards:
 
 Provides company-specific analysis of financial performance, R&D investment, profitability, and historical stock performance through interactive company, fiscal year, and time-period selectors.
 
+![Pharmaceutical Performance Dashboard](images/performance-dashboard.png)
+
 ### Pharmaceutical Industry Comparison
 
 Enables cross-company benchmarking across key financial and market performance indicators, including market capitalization, net income, net profit margins, and R&D investment.
+
+![Pharmaceutical Industry Comparison](images/industry-comparison.png)
 
 ## Project Objective
 
@@ -112,10 +116,11 @@ Sensitive database and Google Cloud credentials are managed through GitHub Actio
 | File or Directory | Description |
 |---|---|
 | `.github/workflows/` | Scheduled automation workflows |
-| Stock price pipeline script | Automated stock price ingestion |
+| `stock_price_pipeline_automation.py` | Automated stock price ingestion |
 | `sync_google_sheets.py` | PostgreSQL-to-Google Sheets synchronization |
 | `requirements.txt` | Python package dependencies |
 | `.gitignore` | Excludes sensitive and unnecessary local files |
+| `images/` | Dashboard screenshots and visual previews |
 | `README.md` | Project documentation |
 
 
