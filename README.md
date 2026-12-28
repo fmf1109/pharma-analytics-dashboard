@@ -12,13 +12,13 @@ The platform consists of two interactive Tableau dashboards:
 
 Provides company-specific analysis of financial performance, R&D investment, profitability, and historical stock performance through interactive company, fiscal year, and time-period selectors.
 
-![Pharmaceutical Performance Dashboard](images/performance-dashboard.png)
+![Pharmaceutical Performance Dashboard](images/Pharmaceutical%20Performance%20Dashboard.png)
 
 ### Pharmaceutical Industry Comparison
 
 Enables cross-company benchmarking across key financial and market performance indicators, including market capitalization, net income, net profit margins, and R&D investment.
 
-![Pharmaceutical Industry Comparison](images/industry-comparison.png)
+![Pharmaceutical Industry Comparison](images/Industry%20Comparison%20Dashboard.png)
 
 ## Project Objective
 
