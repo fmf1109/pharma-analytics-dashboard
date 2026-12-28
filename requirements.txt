@@ -1,0 +1,6 @@
+pandas
+yfinance
+sqlalchemy
+psycopg[binary]
+google-auth
+google-api-python-client
