@@ -111,6 +111,14 @@ The automated workflow:
 
 Sensitive database and Google Cloud credentials are managed through GitHub Actions Secrets rather than being embedded in the source code.
 
+## Development Journal
+
+Throughout the development of this platform, I maintained a comprehensive development journal documenting my technical implementation, design decisions, data collection and validation procedures, troubleshooting processes, and concepts learned.
+
+The 41-page journal provides a chronological record of the project's development from July to December 2026, covering everything from initial database creation to cloud automation, API integration, and the publication of the interactive analytics platform.
+
+[View the Full Development Journal (PDF)](docs/Development_Journal.pdf)
+
 ## Repository Structure
 
 | File or Directory | Description |
@@ -121,8 +129,8 @@ Sensitive database and Google Cloud credentials are managed through GitHub Actio
 | `requirements.txt` | Python package dependencies |
 | `.gitignore` | Excludes sensitive and unnecessary local files |
 | `images/` | Dashboard screenshots and visual previews |
+| `docs/` | Project development journal and technical documentation |
 | `README.md` | Project documentation |
-
 
 ## Author
 
